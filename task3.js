@@ -61,7 +61,7 @@ var images = ["SonicBackground", "MarioBackground", "PacManBackground", "Rainbow
 let backgroundClicks = 0;
 
 function changeImage(BackgroundName){
-$("body").css("background-image", "url(images/"+ BackgroundName +".PNG)")
+$("body").css("background-image", "url(images/"+ BackgroundName +".png)")
 
 }
 
