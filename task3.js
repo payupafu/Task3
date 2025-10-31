@@ -57,16 +57,16 @@ $("#needy-button").click(function () {
 
 
 
-var images = ["SonicBackground", "MarioBackground", "PacManBackground", "RainbowRoad", "Bomberman"];
+var BackgroundImages = ["SonicBackground", "MarioBackground", "PacManBackground", "RainbowRoad", "Bomberman"];
 let backgroundClicks = 0;
 
 function changeImage(BackgroundName){
-$("body").css("background-image", "url(images/"+ BackgroundName +".png)")
-
+$("body").css("background-image", "url(images/"+ BackgroundName +".png)");
 }
 
 $("#background-button").click(function () {
-    changeImage(images[backgroundClicks])
-    backgroundClicks = backgroundClicks + 1
+    changeImage(BackgroundImages[backgroundClicks]);
+    backgroundClicks = backgroundClicks + 1;
+    if (backgroundClicks == 5) { backgroundClicks = 0; }
 
-})
+});
